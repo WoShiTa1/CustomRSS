@@ -1,10 +1,10 @@
 // generate-rss.js
 const fs = require('fs');
 
-const API_URL = 'https://www.zaobao.com.sg/_plat/api/v2/client/site-search';
-const SEARCH = { searchTerm: '刘怡伶', page: 1, pageSize: 100, sort: 'date' };
+const SEARCH_TERMS = ['刘怡伶', 'Tasha Low'];
 const SITE_URL = 'https://woshita1.github.io/CustomRSS/';
 const FEED_URL = `${SITE_URL}feed.xml`;
+const USER_AGENT = 'Mozilla/5.0 (compatible; CustomRSS/1.0; +https://github.com/WoShiTa1/CustomRSS)';
 
 const escapeXml = (s = '') =>
   String(s)
@@ -17,56 +17,102 @@ const escapeXml = (s = '') =>
 // CDATA can't contain "]]>", so split it across two sections if present
 const cdata = (s = '') => `<![CDATA[${String(s).replace(/]]>/g, ']]]]><![CDATA[>')}]]>`;
 
+async function fetchJson(url, options = {}) {
+  const response = await fetch(url, {
+    ...options,
+    headers: { Accept: 'application/json', 'User-Agent': USER_AGENT, ...options.headers },
+  });
+  if (!response.ok) throw new Error(`${url} responded ${response.status} ${response.statusText}`);
+  return response.json();
+}
+
+// 联合早报 site search. Article shape: { id, title, timestamp (unix seconds), thumbnail, category_label, summary, href }
+async function searchZaobao(term) {
+  const json = await fetchJson('https://www.zaobao.com.sg/_plat/api/v2/client/site-search', {
+    method: 'POST',
+    headers: { 'Content-Type': 'application/json' },
+    body: JSON.stringify({ searchTerm: term, page: 1, pageSize: 100, sort: 'date' }),
+  });
+  const articles = json?.data?.articles;
+  if (!Array.isArray(articles)) throw new Error(`Unexpected zaobao response: ${JSON.stringify(json).slice(0, 500)}`);
+  return articles.map(a => ({
+    guid: `zaobao-${a.id}`,
+    source: '联合早报',
+    title: a.title,
+    link: a.href,
+    date: new Date(a.timestamp * 1000),
+    category: a.category_label,
+    summary: a.summary,
+    thumbnail: a.thumbnail,
+  }));
+}
+
+// ICON Singapore search (max 20 per page; only the newest page is fetched).
+// Result shape: { id, path, title, publishDate (ISO), sections: [{ name, nameZH }], image: { crops: { landscape: { src } } } }
+async function searchIcon(term) {
+  const url = `https://www.iconsingapore.com/_plat/api/teaser/search?size=20&sort=latest&q=${encodeURIComponent(term)}`;
+  const json = await fetchJson(url);
+  if (!Array.isArray(json?.results)) throw new Error(`Unexpected ICON response: ${JSON.stringify(json).slice(0, 500)}`);
+  return json.results.map(r => {
+    const section = r.sections?.[0];
+    return {
+      guid: `icon-${r.id}`,
+      source: 'ICON Singapore',
+      title: r.title,
+      link: `https://www.iconsingapore.com${r.path}`,
+      date: new Date(r.publishDate),
+      category: section?.nameZH || section?.name?.trim(),
+      summary: '',
+      thumbnail: r.image?.crops?.landscape?.src,
+    };
+  });
+}
+
 async function buildFeed() {
   try {
-    const response = await fetch(API_URL, {
-      method: 'POST',
-      headers: {
-        'Content-Type': 'application/json',
-        Accept: 'application/json',
-        'User-Agent': 'Mozilla/5.0 (compatible; CustomRSS/1.0; +https://github.com/WoShiTa1/CustomRSS)',
-      },
-      body: JSON.stringify(SEARCH),
-    });
-    if (!response.ok) throw new Error(`API responded ${response.status} ${response.statusText}`);
+    const results = await Promise.all(
+      SEARCH_TERMS.flatMap(term => [searchZaobao(term), searchIcon(term)])
+    );
 
-    const json = await response.json();
-    const articles = json?.data?.articles;
-    if (!Array.isArray(articles)) throw new Error(`Unexpected API response: ${JSON.stringify(json).slice(0, 500)}`);
+    // Merge, de-duplicate across search terms, newest first
+    const byGuid = new Map();
+    for (const item of results.flat()) if (!byGuid.has(item.guid)) byGuid.set(item.guid, item);
+    const items = [...byGuid.values()].sort((a, b) => b.date - a.date);
 
-    // Response shape: { id, title, timestamp (unix seconds), thumbnail, category_label, summary, item_type, href }
-    const items = articles
-      .sort((a, b) => b.timestamp - a.timestamp)
+    const itemsXml = items
       .map(item => `
     <item>
       <title>${cdata(item.title)}</title>
-      <link>${escapeXml(item.href)}</link>
-      <guid isPermaLink="false">zaobao-${escapeXml(item.id)}</guid>
-      <pubDate>${new Date(item.timestamp * 1000).toUTCString()}</pubDate>
-      <category>${escapeXml(item.category_label)}</category>
-      <description>${cdata(item.summary)}</description>${item.thumbnail ? `
+      <link>${escapeXml(item.link)}</link>
+      <guid isPermaLink="false">${escapeXml(item.guid)}</guid>
+      <pubDate>${item.date.toUTCString()}</pubDate>
+      <source url="${escapeXml(FEED_URL)}">${escapeXml(item.source)}</source>${item.category ? `
+      <category>${escapeXml(item.category)}</category>` : ''}
+      <description>${cdata(item.summary || item.title)}</description>${item.thumbnail ? `
       <media:thumbnail url="${escapeXml(item.thumbnail)}" />` : ''}
     </item>`)
       .join('');
 
     // Use the newest article's date so the file only changes when there is new content
-    const lastBuildDate = articles.length ? new Date(articles[0].timestamp * 1000) : new Date();
+    const lastBuildDate = items.length ? items[0].date : new Date();
+    const terms = SEARCH_TERMS.map(escapeXml).join(' / ');
 
     const rssFeed = `<?xml version="1.0" encoding="UTF-8" ?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:media="http://search.yahoo.com/mrss/">
   <channel>
-    <title>联合早报 · ${escapeXml(SEARCH.searchTerm)}</title>
+    <title>${terms} · 联合早报 &amp; ICON Singapore</title>
     <link>${SITE_URL}</link>
-    <description>联合早报 search results for “${escapeXml(SEARCH.searchTerm)}”</description>
+    <description>联合早报 and ICON Singapore search results for ${terms}</description>
     <language>zh-cn</language>
     <lastBuildDate>${lastBuildDate.toUTCString()}</lastBuildDate>
-    <atom:link href="${FEED_URL}" rel="self" type="application/rss+xml" />${items}
+    <atom:link href="${FEED_URL}" rel="self" type="application/rss+xml" />${itemsXml}
   </channel>
 </rss>
 `;
 
     fs.writeFileSync('feed.xml', rssFeed);
-    console.log(`RSS feed generated with ${articles.length} items.`);
+    const counts = items.reduce((acc, i) => ({ ...acc, [i.source]: (acc[i.source] || 0) + 1 }), {});
+    console.log(`RSS feed generated with ${items.length} items.`, counts);
   } catch (error) {
     console.error('Error generating feed:', error);
     process.exit(1);
