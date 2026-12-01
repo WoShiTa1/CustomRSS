@@ -47,22 +47,27 @@ async function searchZaobao(term) {
   }));
 }
 
-// ICON Singapore search (max 20 per page; only the newest page is fetched).
-// Result shape: { id, path, title, publishDate (ISO), sections: [{ name, nameZH }], image: { crops: { landscape: { src } } } }
-async function searchIcon(term) {
-  const url = `https://www.iconsingapore.com/_plat/api/teaser/search?size=20&sort=latest&q=${encodeURIComponent(term)}`;
-  const json = await fetchJson(url);
-  if (!Array.isArray(json?.results)) throw new Error(`Unexpected ICON response: ${JSON.stringify(json).slice(0, 500)}`);
+// ICON Singapore / Nuyou share the same SPH search API (max 20 per page; only the newest page is fetched,
+// as requesting further pages returns a server error).
+// Result shape: { id, path, title, description?, publishDate (ISO), sections: [{ name, nameZH }], image: { crops: { landscape: { src } } } }
+const TEASER_SITES = [
+  { key: 'icon', source: 'ICON Singapore', origin: 'https://www.iconsingapore.com' },
+  { key: 'nuyou', source: 'Nuyou 女友', origin: 'https://www.nuyou.com.sg' },
+];
+
+async function searchTeaserSite({ key, source, origin }, term) {
+  const json = await fetchJson(`${origin}/_plat/api/teaser/search?size=20&sort=latest&q=${encodeURIComponent(term)}`);
+  if (!Array.isArray(json?.results)) throw new Error(`Unexpected ${source} response: ${JSON.stringify(json).slice(0, 500)}`);
   return json.results.map(r => {
     const section = r.sections?.[0];
     return {
-      guid: `icon-${r.id}`,
-      source: 'ICON Singapore',
+      guid: `${key}-${r.id}`,
+      source,
       title: r.title,
-      link: `https://www.iconsingapore.com${r.path}`,
+      link: `${origin}${r.path}`,
       date: new Date(r.publishDate),
       category: section?.nameZH || section?.name?.trim(),
-      summary: '',
+      summary: r.description || '',
       thumbnail: r.image?.crops?.landscape?.src,
     };
   });
@@ -71,7 +76,7 @@ async function searchIcon(term) {
 async function buildFeed() {
   try {
     const results = await Promise.all(
-      SEARCH_TERMS.flatMap(term => [searchZaobao(term), searchIcon(term)])
+      SEARCH_TERMS.flatMap(term => [searchZaobao(term), ...TEASER_SITES.map(site => searchTeaserSite(site, term))])
     );
 
     // Merge, de-duplicate across search terms, newest first
@@ -100,9 +105,9 @@ async function buildFeed() {
     const rssFeed = `<?xml version="1.0" encoding="UTF-8" ?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:media="http://search.yahoo.com/mrss/">
   <channel>
-    <title>${terms} · 联合早报 &amp; ICON Singapore</title>
+    <title>${terms} · 联合早报, ICON &amp; Nuyou</title>
     <link>${SITE_URL}</link>
-    <description>联合早报 and ICON Singapore search results for ${terms}</description>
+    <description>联合早报, ICON Singapore and Nuyou search results for ${terms}</description>
     <language>zh-cn</language>
     <lastBuildDate>${lastBuildDate.toUTCString()}</lastBuildDate>
     <atom:link href="${FEED_URL}" rel="self" type="application/rss+xml" />${itemsXml}

@@ -1,9 +1,9 @@
 <?xml version="1.0" encoding="UTF-8" ?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:media="http://search.yahoo.com/mrss/">
   <channel>
-    <title>刘怡伶 / Tasha Low · 联合早报 &amp; ICON Singapore</title>
+    <title>刘怡伶 / Tasha Low · 联合早报, ICON &amp; Nuyou</title>
     <link>https://woshita1.github.io/CustomRSS/</link>
-    <description>联合早报 and ICON Singapore search results for 刘怡伶 / Tasha Low</description>
+    <description>联合早报, ICON Singapore and Nuyou search results for 刘怡伶 / Tasha Low</description>
     <language>zh-cn</language>
     <lastBuildDate>Tue, 01 Dec 2026 02:36:28 GMT</lastBuildDate>
     <atom:link href="https://woshita1.github.io/CustomRSS/feed.xml" rel="self" type="application/rss+xml" />
@@ -127,6 +127,16 @@
       <media:thumbnail url="https://cassette.sphdigital.com.sg/image/icon/92f383ba7107ae981f39a004d3837bd55a92c8e1d52e8c14724a6ba6c2e3d371" />
     </item>
     <item>
+      <title><![CDATA[《小娘惹》第三部公开海选 盘点网友最期待6大看点]]></title>
+      <link>https://www.nuyou.com.sg/lifestyle/little-nyonya-season-3-open-casting</link>
+      <guid isPermaLink="false">nuyou-9302184</guid>
+      <pubDate>Thu, 02 Jul 2026 09:30:53 GMT</pubDate>
+      <source url="https://woshita1.github.io/CustomRSS/feed.xml">Nuyou 女友</source>
+      <category>生活</category>
+      <description><![CDATA[《小娘惹》第3部来了！除了公开海选新演员，网友最期待的6大亮点]]></description>
+      <media:thumbnail url="https://cassette.sphdigital.com.sg/image/nuyou/a9403286f8ecf7f1efb3c8f65a7471d253387d6c53ddd78256a1b7795546d052" />
+    </item>
+    <item>
       <title><![CDATA[郑惠玉 松弛之间找到最自在的位置]]></title>
       <link>https://www.iconsingapore.com/people/zoe-tay-ah-jie-singapore-actress</link>
       <guid isPermaLink="false">icon-9287544</guid>
@@ -135,6 +145,16 @@
       <category>人物</category>
       <description><![CDATA[郑惠玉 松弛之间找到最自在的位置]]></description>
       <media:thumbnail url="https://cassette.sphdigital.com.sg/image/icon/20eda86827407fdc4b97e64d158ed1fe6926251767b4f3095bc2c89fd3f949bf" />
+    </item>
+    <item>
+      <title><![CDATA[《小娘惹之翡翠山》热潮：新加坡娘惹装哪里找？]]></title>
+      <link>https://www.nuyou.com.sg/zh-hans/style/how-to-dress-like-a-little-nyonya-in-emerald-hill-the-little-nyonya-story-kebaya-style-tips-where-to</link>
+      <guid isPermaLink="false">nuyou-7215761</guid>
+      <pubDate>Tue, 30 Jun 2026 05:15:16 GMT</pubDate>
+      <source url="https://woshita1.github.io/CustomRSS/feed.xml">Nuyou 女友</source>
+      <category>时尚</category>
+      <description><![CDATA[想变身一日小娘惹？穿搭技巧＋店铺推荐，娘惹装全攻略看这里！]]></description>
+      <media:thumbnail url="https://cassette.sphdigital.com.sg/image/nuyou/0163013a5da20bc2e1d5d7ed3b8306482e0d07d7601506a8a6fae5a4c846d2b9" />
     </item>
     <item>
       <title><![CDATA[首次对着手机演戏 李国煌：得“接受现实”]]></title>
@@ -157,6 +177,36 @@
       <media:thumbnail url="https://cassette.sphdigital.com.sg/image/icon/8c8a0e3b60a3555c6f165d084841fde77bb310762882936fc4bb2aa36c610176" />
     </item>
     <item>
+      <title><![CDATA[DEAR ME... 封面人物黄暄婷给50岁自己的一封信]]></title>
+      <link>https://www.nuyou.com.sg/celebs/chantalle-ng-letter-to-her-50-year-old-self</link>
+      <guid isPermaLink="false">nuyou-9021755</guid>
+      <pubDate>Sat, 09 May 2026 04:56:06 GMT</pubDate>
+      <source url="https://woshita1.github.io/CustomRSS/feed.xml">Nuyou 女友</source>
+      <category>星闻</category>
+      <description><![CDATA[如果要写一封信给50岁的自己，你会写什么？ 《女友》发出这一提问，邀请Chantalle跨越时空—— 回顾过去、梳理当下，也与未来的自己展开对话。]]></description>
+      <media:thumbnail url="https://cassette.sphdigital.com.sg/image/nuyou/f867f7e2d5dad7f97c4ae903165e2972102d557c3ff44bb08e7aaaf55af140df" />
+    </item>
+    <item>
+      <title><![CDATA[母亲节必看：本地戏剧中的5位母亲代表]]></title>
+      <link>https://www.nuyou.com.sg/lifestyle/local-drama-mother-figures-mothers-day-singapore-drama-moms</link>
+      <guid isPermaLink="false">nuyou-9018492</guid>
+      <pubDate>Fri, 08 May 2026 09:20:08 GMT</pubDate>
+      <source url="https://woshita1.github.io/CustomRSS/feed.xml">Nuyou 女友</source>
+      <category>生活</category>
+      <description><![CDATA[从传统严母、为家庭默默付出的妻子，到努力在事业与育儿之间寻找平衡的职业妈妈，本地戏剧中的母亲角色，总能让人看见最真实的人生样貌。值此母亲节之际，我们透过五位令人印象深刻的本地剧妈妈角色，看见母爱的不同模样，以及女性在家庭、婚姻与人生中的坚韧与温柔。]]></description>
+      <media:thumbnail url="https://cassette.sphdigital.com.sg/image/nuyou/045043df19df355a977ca45d963b380183c5a3c38749436bf7e16faf0e64e6b7" />
+    </item>
+    <item>
+      <title><![CDATA[红星大奖2026：盘点最有“记忆点”的发型]]></title>
+      <link>https://www.nuyou.com.sg/beauty/star-awards-2026-best-hairstyle</link>
+      <guid isPermaLink="false">nuyou-8944065</guid>
+      <pubDate>Fri, 24 Apr 2026 08:04:24 GMT</pubDate>
+      <source url="https://woshita1.github.io/CustomRSS/feed.xml">Nuyou 女友</source>
+      <category>美容</category>
+      <description><![CDATA[今年好多女星偏向“安全牌”，不过《女友》还是选出了一些较有“记忆点”的发型，一起来盘点！]]></description>
+      <media:thumbnail url="https://cassette.sphdigital.com.sg/image/nuyou/d4172c8d75f93982202a7d981d98387bbd0b290879f4b3dac15cbf79cd793993" />
+    </item>
+    <item>
       <title><![CDATA[红星大奖2026：“超级红星”黄思恬珠宝穿搭术]]></title>
       <link>https://www.iconsingapore.com/watches-and-jewellery/star-awards-carrie-wong-best-jewellery-looks</link>
       <guid isPermaLink="false">icon-8875234</guid>
@@ -165,6 +215,26 @@
       <category>精表珠宝</category>
       <description><![CDATA[红星大奖2026：“超级红星”黄思恬珠宝穿搭术]]></description>
       <media:thumbnail url="https://cassette.sphdigital.com.sg/image/icon/e68559bf482275b7dcbb724caced06728e77d3e05bba03bbbe7e7961fca271db" />
+    </item>
+    <item>
+      <title><![CDATA[黄思恬32岁登顶 ，“后巅峰期”才是职场真考验]]></title>
+      <link>https://www.nuyou.com.sg/lifestyle/carrie-wong-career-peak-anxiety-after-success</link>
+      <guid isPermaLink="false">nuyou-8914873</guid>
+      <pubDate>Mon, 20 Apr 2026 01:34:00 GMT</pubDate>
+      <source url="https://woshita1.github.io/CustomRSS/feed.xml">Nuyou 女友</source>
+      <category>生活</category>
+      <description><![CDATA[在新加坡，32岁大概是什么阶段？对黄思恬来说，32岁已经是《红星大奖》封神的年纪。]]></description>
+      <media:thumbnail url="https://cassette.sphdigital.com.sg/image/nuyou/c9d90ab95410241ed1adf0e7b54b55f8538aa05b4c8f082c326ffbbb32cbb26b" />
+    </item>
+    <item>
+      <title><![CDATA[红星大奖2026女星红毯之“最”：12个出圈造型盘点]]></title>
+      <link>https://www.nuyou.com.sg/style/star-awards-2026-best-dressed-female-red-carpet</link>
+      <guid isPermaLink="false">nuyou-8919752</guid>
+      <pubDate>Sun, 19 Apr 2026 15:50:04 GMT</pubDate>
+      <source url="https://woshita1.github.io/CustomRSS/feed.xml">Nuyou 女友</source>
+      <category>时尚</category>
+      <description><![CDATA[红星大奖2026红毯造型盘点，本届女星从典雅、暗黑、性感到纯粹大气，各自展现鲜明风格，我们选出12个最令人印象深刻的造型。]]></description>
+      <media:thumbnail url="https://cassette.sphdigital.com.sg/image/nuyou/73bd557e265aca2f4f8d6aac20385a090c439ccecbcaa9a2a0aaad3a0e7bd7df" />
     </item>
     <item>
       <title><![CDATA[陈泂江击败陈汉玮夺“红星大奖”视帝 刘子绚众望所归首度封后]]></title>
@@ -217,6 +287,16 @@
       <media:thumbnail url="https://cassette.sphdigital.com.sg/image/zaobao/6ce76e32f609be4b08dffe59139a552210ad8ace21ef257be7b57aa6e94a89e2" />
     </item>
     <item>
+      <title><![CDATA[逐一点评红星大奖2026《最佳女主角》入围者]]></title>
+      <link>https://www.nuyou.com.sg/celebs/star-awards-2026-best-actress-nominees</link>
+      <guid isPermaLink="false">nuyou-8898071</guid>
+      <pubDate>Wed, 15 Apr 2026 08:04:54 GMT</pubDate>
+      <source url="https://woshita1.github.io/CustomRSS/feed.xml">Nuyou 女友</source>
+      <category>星闻</category>
+      <description><![CDATA[原来今年这么难选！红星大奖最佳女主角5位入围者谁最有机会？]]></description>
+      <media:thumbnail url="https://cassette.sphdigital.com.sg/image/nuyou/f69242eef085a292a2a90f30f89900b39b72540a9480b8e24750b21157d227b1" />
+    </item>
+    <item>
       <title><![CDATA[红星大奖2026：《小娘惹之翡翠山》刘子绚最佳珠宝造型]]></title>
       <link>https://www.iconsingapore.com/watches-and-jewellery/star-awards-jesseca-liu-best-jewellery-looks</link>
       <guid isPermaLink="false">icon-5580993</guid>
@@ -255,6 +335,16 @@
       <category>时尚</category>
       <description><![CDATA[红星大奖红毯穿搭：女星最爱着装风格]]></description>
       <media:thumbnail url="https://cassette.sphdigital.com.sg/image/icon/907bba8f5c6e0dcf49526e34b4d21f1a0123018593a248f4d9d156e6a0cf38c0" />
+    </item>
+    <item>
+      <title><![CDATA[《红星大奖》大热门：《小娘惹之翡翠山》编剧洪荣狄亲揭入围心声]]></title>
+      <link>https://www.nuyou.com.sg/lifestyle/emerald-hill-the-little-nyonya-story-star-awards-2026</link>
+      <guid isPermaLink="false">nuyou-8862524</guid>
+      <pubDate>Wed, 08 Apr 2026 13:31:21 GMT</pubDate>
+      <source url="https://woshita1.github.io/CustomRSS/feed.xml">Nuyou 女友</source>
+      <category>生活</category>
+      <description><![CDATA[原来在编剧洪荣狄眼中最适合演出白阿力的竟然是......还有哪位演员是他心目中的入围遗珠？]]></description>
+      <media:thumbnail url="https://cassette.sphdigital.com.sg/image/nuyou/93f9fc18519d810408372eb20779028a390683d0c76962b3f33a9fe88cd75f2e" />
     </item>
     <item>
       <title><![CDATA[红星大奖2026：《小娘惹之翡翠山》黄暄婷珠宝穿搭术]]></title>
@@ -334,6 +424,16 @@
       <category>entertainment</category>
       <description><![CDATA[重头剧《小娘惹之翡翠山》（简称《翡翠山》）的二少奶奶、张心娘和张安娜一同入围“红星大奖”角逐视后宝座，戏中另一娘惹黄晶玲表现不俗却成了遗珠！此外，七届视帝陈汉玮凭《你好，再见》第16次入围“最佳男主角”，声称已是半退休状态的谢韶光则自动退出角逐，希望把聚光灯留给在线上的优秀演员。]]></description>
       <media:thumbnail url="https://cassette.sphdigital.com.sg/image/zaobao/53b39c2ff0457016f72b535bd3a7936e11c13f267abe8d19e88dbfbf856c0787" />
+    </item>
+    <item>
+      <title><![CDATA[看本地艺人们2026的时尚拜年LOOKS]]></title>
+      <link>https://www.nuyou.com.sg/fashion/local-celebrities-2026-cny-fashion-looks</link>
+      <guid isPermaLink="false">nuyou-8602699</guid>
+      <pubDate>Fri, 20 Feb 2026 09:50:13 GMT</pubDate>
+      <source url="https://woshita1.github.io/CustomRSS/feed.xml">Nuyou 女友</source>
+      <category>时尚</category>
+      <description><![CDATA[来看看艺人们怎么在新的一年马上亮丽。]]></description>
+      <media:thumbnail url="https://cassette.sphdigital.com.sg/image/nuyou/18a96be2a83df3b3a4be709b0a66396aa55e4dde0cdbfc03036df9a756ecdcb9" />
     </item>
     <item>
       <title><![CDATA[陈慧琳、叶童、郑秀晶齐聚！Ralph Lauren 2026秋季系列展现多元女性风貌]]></title>
@@ -416,6 +516,16 @@
       <media:thumbnail url="https://cassette.sphdigital.com.sg/image/icon/1ec9e9b9040bafddbcca58d30ac294cf14b39171d27c7dd7b15e3451d9a49f5e" />
     </item>
     <item>
+      <title><![CDATA[《女友》2025封面回顾]]></title>
+      <link>https://www.nuyou.com.sg/celebs/which-is-your-favourite-nuyou-cover-of-2025</link>
+      <guid isPermaLink="false">nuyou-7949444</guid>
+      <pubDate>Mon, 15 Dec 2025 01:11:55 GMT</pubDate>
+      <source url="https://woshita1.github.io/CustomRSS/feed.xml">Nuyou 女友</source>
+      <category>星闻</category>
+      <description><![CDATA[2025这一年的《女友》封面精彩瞬间，全都为你呈现！]]></description>
+      <media:thumbnail url="https://cassette.sphdigital.com.sg/image/nuyou/fe3ac6962ee52f4ac92514dadd6e784a1f085e2388a180046e1957969c4e112f" />
+    </item>
+    <item>
       <title><![CDATA[工作十年宣布新身份 张哲通：我当房奴了]]></title>
       <link>https://www.zaobao.com.sg/entertainment/story20251206-7924373</link>
       <guid isPermaLink="false">zaobao-7924373</guid>
@@ -426,6 +536,16 @@
       <media:thumbnail url="https://cassette.sphdigital.com.sg/image/zaobao/9689122483f8c4ac8d5e63a85fbe2c7fc481c435d408cbae05cdde2f4cbc02be" />
     </item>
     <item>
+      <title><![CDATA[全城热议的Chanel大秀！一文看尽明星造型及现场分享]]></title>
+      <link>https://www.nuyou.com.sg/style/chanel-cruise-2025-26-singapore-show-celebrity-looks</link>
+      <guid isPermaLink="false">nuyou-7773265</guid>
+      <pubDate>Wed, 05 Nov 2025 09:16:43 GMT</pubDate>
+      <source url="https://woshita1.github.io/CustomRSS/feed.xml">Nuyou 女友</source>
+      <category>时尚</category>
+      <description><![CDATA[Chanel 2025/26早春度假大秀11月4日于本地Raffles Hotel盛大登场，全城焦点尽聚。以下我们精选Tilda Swinton、许玮甯、刘雯、孙燕姿等明星嘉宾的现场分享与亮眼造型！]]></description>
+      <media:thumbnail url="https://cassette.sphdigital.com.sg/image/nuyou/e0412b20db8f654aa3c57799b9272672d640df7bc0822c4fdf751f42441eda04" />
+    </item>
+    <item>
       <title><![CDATA[香奈儿2025/26早春度假系列登陆新加坡  孙燕姿、林俊杰、许玮甯等明星共赴时尚盛宴]]></title>
       <link>https://www.iconsingapore.com/fashion/chanel-cruise-2025-26-raffles-hotel-singapore-celebrities</link>
       <guid isPermaLink="false">icon-7771753</guid>
@@ -434,6 +554,16 @@
       <category>时尚</category>
       <description><![CDATA[香奈儿2025/26早春度假系列登陆新加坡  孙燕姿、林俊杰、许玮甯等明星共赴时尚盛宴]]></description>
       <media:thumbnail url="https://cassette.sphdigital.com.sg/image/icon/78e3f8a799301a363ed3757dc081184de741ea2d9c1d52316ffa708b4eee6c4e" />
+    </item>
+    <item>
+      <title><![CDATA[群星汇聚Polo Ralph Lauren Shaw Centre十周年开业庆典]]></title>
+      <link>https://www.nuyou.com.sg/style/celebrities-polo-ralph-lauren-shaw-centre-singapore-10th-anniversary</link>
+      <guid isPermaLink="false">nuyou-7730021</guid>
+      <pubDate>Tue, 28 Oct 2025 07:10:34 GMT</pubDate>
+      <source url="https://woshita1.github.io/CustomRSS/feed.xml">Nuyou 女友</source>
+      <category>时尚</category>
+      <description><![CDATA[小编为你盘点艺人们的抢眼时尚造型，相信可以给你很多shopping和搭配灵感哦！]]></description>
+      <media:thumbnail url="https://cassette.sphdigital.com.sg/image/nuyou/6ac1d6ff9bd6f9f34a2bde9c30c1093b8a27fb8e1a68e22728af1874616cbb4e" />
     </item>
     <item>
       <title><![CDATA[Polo Ralph Lauren邵氏大厦10周年庆：群星齐聚见证节日装置盛大揭幕]]></title>
@@ -535,6 +665,26 @@
       <media:thumbnail url="https://cassette.sphdigital.com.sg/image/zaobao/414ea5d6d1d8bd0cb64dcd8e04ca02e9a29383bf2e3e9aaf86f9a9c15261587e" />
     </item>
     <item>
+      <title><![CDATA[《小娘惹之翡翠山》掀热潮：这些本地剧集也登上高峰]]></title>
+      <link>https://www.nuyou.com.sg/lifestyle/singapore-dramas-watch-after-emerald-hill-little-nyonya-story</link>
+      <guid isPermaLink="false">nuyou-7295806</guid>
+      <pubDate>Thu, 07 Aug 2025 09:29:05 GMT</pubDate>
+      <source url="https://woshita1.github.io/CustomRSS/feed.xml">Nuyou 女友</source>
+      <category>生活</category>
+      <description><![CDATA[鼓掌!新加坡影视作品越来越受到国外观众的关注。]]></description>
+      <media:thumbnail url="https://cassette.sphdigital.com.sg/image/nuyou/c7480e7f2d4b28feca003ced423e2a797ef9a0d834f4bf13cdd6ed28d0d2d07c" />
+    </item>
+    <item>
+      <title><![CDATA[李铭顺：得奖不是目标，把戏演好才是底气]]></title>
+      <link>https://www.nuyou.com.sg/celebs/actor-christopher-lee-on-30-years-of-acting-i-never-act-for-awards</link>
+      <guid isPermaLink="false">nuyou-7260876</guid>
+      <pubDate>Mon, 28 Jul 2025 06:24:09 GMT</pubDate>
+      <source url="https://woshita1.github.io/CustomRSS/feed.xml">Nuyou 女友</source>
+      <category>星闻</category>
+      <description><![CDATA[李铭顺回顾30年演艺生涯，分享他对表演的真诚态度与坚持。获奖不是目标，他强调演好戏、传承新人、不断挑战自我才是他的动力。专访揭示他的人生转折、角色选择和未来展望。]]></description>
+      <media:thumbnail url="https://cassette.sphdigital.com.sg/image/nuyou/6062d9e724c3c19569e2b8d9f144721269c9c0ceb52f9b0482bfd0e45022f4ed" />
+    </item>
+    <item>
       <title><![CDATA[【娱乐投票】“红星25”最尴尬时刻？]]></title>
       <link>https://www.zaobao.com.sg/entertainment/story20250709-7107973</link>
       <guid isPermaLink="false">zaobao-7107973</guid>
@@ -573,6 +723,16 @@
       <category>entertainment</category>
       <description><![CDATA[“红星大奖2025”于7月6日圆满落幕。典礼今年迎来30周年，历届“超级红星”们齐聚，再加上颁奖嘉宾周润发、刘青云和陈洁仪助阵，星光熠熠。荧幕上颁奖闹哄哄，《联合早报》也来个场外颁奖，细数“红星之最”。]]></description>
       <media:thumbnail url="https://cassette.sphdigital.com.sg/image/zaobao/cafef5d65312642695139cf659824d84f86af64e61415d7506ef5a286e0f65cc" />
+    </item>
+    <item>
+      <title><![CDATA[《红星大奖2025》女星红毯抢眼造型]]></title>
+      <link>https://www.nuyou.com.sg/style/female-celebs-stunning-fashion-looks-at-star-awards-2025</link>
+      <guid isPermaLink="false">nuyou-7217388</guid>
+      <pubDate>Sun, 06 Jul 2025 15:42:40 GMT</pubDate>
+      <source url="https://woshita1.github.io/CustomRSS/feed.xml">Nuyou 女友</source>
+      <category>时尚</category>
+      <description><![CDATA[《红星大奖2025》红毯女星看点满满，《女友》为你介绍当晚的亮眼造型！]]></description>
+      <media:thumbnail url="https://cassette.sphdigital.com.sg/image/nuyou/20d2ddc4f5da441a6dc668fae0580d4c497423570b20fb3d0e47f3e29b44c33a" />
     </item>
     <item>
       <title><![CDATA[“夫妻档”宣萱李铭顺红星大奖凭同部剧称王封后]]></title>
@@ -634,6 +794,16 @@
       <media:thumbnail url="https://cassette.sphdigital.com.sg/image/icon/43055b90f745dcbecc31e3bdcc68d94fc4f256f1962af2a7d960480982161e98" />
     </item>
     <item>
+      <title><![CDATA[专访黄暄婷 —— 我在饰演的角色里放大了某一面的自己]]></title>
+      <link>https://www.nuyou.com.sg/celebs/exclusive-interview-chantalle-ng-every-role-she-plays-is-a-part-of-the-real-her-zhang-anna-emerald</link>
+      <guid isPermaLink="false">nuyou-7216851</guid>
+      <pubDate>Wed, 04 Jun 2025 02:00:00 GMT</pubDate>
+      <source url="https://woshita1.github.io/CustomRSS/feed.xml">Nuyou 女友</source>
+      <category>星闻</category>
+      <description><![CDATA[“张安娜”让人看得咬牙切齿，黄暄婷却对角色的心境感同身受？还说，其实从她身上也能看到自己。]]></description>
+      <media:thumbnail url="https://cassette.sphdigital.com.sg/image/nuyou/1b160a83d5e657625201c9d347208bf57c113d5b8e2a5a23b8214ca2bf9c4bb5" />
+    </item>
+    <item>
       <title><![CDATA[刘怡伶首争红星演技奖 借《爱不虚拟》治愈在韩打拼创伤]]></title>
       <link>https://www.zaobao.com.sg/entertainment/story20250527-6482903</link>
       <guid isPermaLink="false">zaobao-6482903</guid>
@@ -644,6 +814,18 @@
       <media:thumbnail url="https://cassette.sphdigital.com.sg/image/zaobao-sm/b95715640225da61910203a4aa080e17e68709b4e63c3e1cae7f60bebd89a863" />
     </item>
     <item>
+      <title><![CDATA[2025红星大奖Q&A：谁赢不重要，先吃饱再说！]]></title>
+      <link>https://www.nuyou.com.sg/celebs/star-awards-2025-behind-the-scenes-nominees-funniest-real-moments</link>
+      <guid isPermaLink="false">nuyou-7216779</guid>
+      <pubDate>Wed, 21 May 2025 09:32:34 GMT</pubDate>
+      <source url="https://woshita1.github.io/CustomRSS/feed.xml">Nuyou 女友</source>
+      <category>星闻</category>
+      <description><![CDATA[今年红星大奖，大家都在推别人赢？
+
+#STARWARDS2025]]></description>
+      <media:thumbnail url="https://cassette.sphdigital.com.sg/image/nuyou/6ae55c14fd9101539faa1a90cd5fe1cedb2d001b96238602d5fdf5617c3c0183" />
+    </item>
+    <item>
       <title><![CDATA[港星宣萱角逐红星大奖 或阻本地演员“破蛋”封后]]></title>
       <link>https://www.zaobao.com.sg/entertainment/story20250520-6430800</link>
       <guid isPermaLink="false">zaobao-6430800</guid>
@@ -652,6 +834,27 @@
       <category>entertainment</category>
       <description><![CDATA[新传媒星期二（5月20日）在记者会上公布“红星大奖2025”入围名单，准视帝视后名单备受瞩目。角逐最佳女主角奖的是《浴水重生》黄暄婷、《嫁给不同世界的你》陈凤玲、《不可饶恕的罪恶》的刘子绚和洪凌，以及演出新加坡剧《谁杀了她》的港星宣萱。]]></description>
       <media:thumbnail url="https://cassette.sphdigital.com.sg/image/zaobao/a16844571f56af5d7d10873f5041fd57380e8499d4b9b0ba2f9a614ba05e808c" />
+    </item>
+    <item>
+      <title><![CDATA[从《翡翠山》三段爱情结局领悟到的爱情道理]]></title>
+      <link>https://www.nuyou.com.sg/lifestyle/painful-yet-sweet-love-lesson-learned-from-emerald-hill-the-little-nyonya-story</link>
+      <guid isPermaLink="false">nuyou-7216743</guid>
+      <pubDate>Fri, 16 May 2025 07:26:55 GMT</pubDate>
+      <source url="https://woshita1.github.io/CustomRSS/feed.xml">Nuyou 女友</source>
+      <category>生活</category>
+      <description><![CDATA[追完全剧的你，不妨跟着我们一同回顾《小娘惹之翡翠山》里那些启发人心的爱情道理吧！
+]]></description>
+      <media:thumbnail url="https://cassette.sphdigital.com.sg/image/nuyou/3cae4a1e12bfcb1d6678336bf9d935a46ee0e313e607a9700857908f275ce2cc" />
+    </item>
+    <item>
+      <title><![CDATA[《小娘惹之翡翠山》演员戏外的抢眼造型]]></title>
+      <link>https://www.nuyou.com.sg/style/off-screen-style-stars-fashion-looks-of-emerald-hill-the-little-nyonya-story-cast</link>
+      <guid isPermaLink="false">nuyou-7216722</guid>
+      <pubDate>Tue, 13 May 2025 06:19:05 GMT</pubDate>
+      <source url="https://woshita1.github.io/CustomRSS/feed.xml">Nuyou 女友</source>
+      <category>时尚</category>
+      <description><![CDATA[一脱戏服，《小娘惹之翡翠山》的这群演员立刻换上最in的时装战袍！]]></description>
+      <media:thumbnail url="https://cassette.sphdigital.com.sg/image/nuyou/d06f81b218db031be4efd77a697958b7e799ac10a3402cacab97ab83faac980a" />
     </item>
     <item>
       <title><![CDATA[《小娘惹之翡翠山》重掀本地剧海外热潮]]></title>
@@ -771,6 +974,16 @@
       <category>entertainment</category>
       <description><![CDATA[新传媒为2025年新加坡剧《小娘惹之翡翠山》（以下简称《翡翠山》）的宣传放了不少心思。戏未播，先采用人海战术，安排一众演员到土生文化馆出席发布会，到星耀樟宜和邻里跟民众搏感情；戏播出后，派出穿上卡峇雅的“素人娘惹团队”拿着戏剧海报搭地铁，在牛车水、乌节路等地趴趴走吸睛。这部重头剧的宣传预算看来不少，久违地如此劳师动众，展现新传媒势在必得的心。顺带一提，每部戏都蕴含台前幕后的心血，可别忘了给较小的制作更多的造势机会和创意宣传。]]></description>
       <media:thumbnail url="https://cassette.sphdigital.com.sg/image/zaobao/72ae0eabda674e5f660f86c02fc2ecbf66a97f69924ffda60080046b474a1c7c" />
+    </item>
+    <item>
+      <title><![CDATA[《小娘惹之翡翠山》女主角刘怡伶的优雅时尚造型]]></title>
+      <link>https://www.nuyou.com.sg/style/elegant-fashion-looks-of-emerald-hill-the-little-nyonya-story-star-tasha-low</link>
+      <guid isPermaLink="false">nuyou-7215696</guid>
+      <pubDate>Wed, 19 Mar 2025 09:34:35 GMT</pubDate>
+      <source url="https://woshita1.github.io/CustomRSS/feed.xml">Nuyou 女友</source>
+      <category>时尚</category>
+      <description><![CDATA[甜美热辣，优雅帅气——你喜欢哪种风格的刘怡伶？]]></description>
+      <media:thumbnail url="https://cassette.sphdigital.com.sg/image/nuyou/c47260eb8f6762821edc0fbfc85c8839aa4eaa4503f3b61851e2db8c4b357779" />
     </item>
     <item>
       <title><![CDATA[《翡翠山》打败韩剧登Netflix冠军 刘怡伶：激动不已]]></title>
@@ -910,6 +1123,16 @@
       <description><![CDATA[刘怡伶在《浴水重生》通过细腻的表演，捕捉到了角色的复杂情感和内心冲突，让我能够深刻感受到她的角色王希琳的经历和成长。她在细节上的处理非常到位，无论是微妙的表情变化，还是精准的眼神交流，都让角色显得真实而有层次感。她能够通过一个简单的眼神或微笑，传递王希琳内心的坚定、脆弱或矛盾，使观众对角色的情感产生共鸣。从刘怡伶的演技可以看出她对角色的背景和心理有深刻的理解，她不仅仅是在扮演一个角色，而是通过自己的表演赋予角色生命和灵魂，不仅增强了角色的魅力，使王希琳的形象更加立体和真实，也提升了整部剧的质量和观赏性。——观众（XXX630）]]></description>
     </item>
     <item>
+      <title><![CDATA[本地艺人TASHA的甜辣造型]]></title>
+      <link>https://www.nuyou.com.sg/style/fashion-tips-from-october-birthday-girl-tasha-low-for-sweetly-sexy-looks</link>
+      <guid isPermaLink="false">nuyou-7212668</guid>
+      <pubDate>Mon, 05 Aug 2024 07:47:00 GMT</pubDate>
+      <source url="https://woshita1.github.io/CustomRSS/feed.xml">Nuyou 女友</source>
+      <category>时尚</category>
+      <description><![CDATA[本地艺人刘怡伶，私下的穿搭好有元气。]]></description>
+      <media:thumbnail url="https://cassette.sphdigital.com.sg/image/nuyou/e172214507ada41a463ff2c07f1dc2a030839643bf59e87bce44575edeaddcf2" />
+    </item>
+    <item>
       <title><![CDATA[娱乐吃瓜：黄暄婷刘怡伶不抢资源 洪乙心和好友酒店“走秀”]]></title>
       <link>https://www.zaobao.com.sg/entertainment/story20240730-4272711</link>
       <guid isPermaLink="false">zaobao-4272711</guid>
@@ -970,6 +1193,16 @@
       <media:thumbnail url="https://cassette.sphdigital.com.sg/image/zaobao/0b5c99630df45a6a6b72f2f222abdd3376579375a9149c02602c78455fc0c932" />
     </item>
     <item>
+      <title><![CDATA[众星齐聚本地CARTIER TRINITY 100庆祝盛会]]></title>
+      <link>https://www.nuyou.com.sg/style/cartiers-star-studded-night-celebrating-100-years-of-trinity-with-jisoo-jackson-wang-and-more</link>
+      <guid isPermaLink="false">nuyou-7214278</guid>
+      <pubDate>Mon, 15 Jul 2024 07:02:50 GMT</pubDate>
+      <source url="https://woshita1.github.io/CustomRSS/feed.xml">Nuyou 女友</source>
+      <category>时尚</category>
+      <description><![CDATA[中韩泰星以及众多本地艺人、区域名人都来共襄盛举。]]></description>
+      <media:thumbnail url="https://cassette.sphdigital.com.sg/image/nuyou/7f27133290ff21c4166c07a557d107c03eaec8ff424f9bad93cb9dc82c0203af" />
+    </item>
+    <item>
       <title><![CDATA[修杰楷参演《翡翠山》 与刘子绚演夫妻]]></title>
       <link>https://www.zaobao.com.sg/entertainment/story20240516-3672764</link>
       <guid isPermaLink="false">zaobao-3672764</guid>
@@ -998,6 +1231,16 @@
       <category>entertainment</category>
       <description><![CDATA[韩剧《泪之女王》女主角金智媛为角色而进行身材管理长达一年，引发热议。记者5月3日到新传媒重头剧《小娘惹之翡翠山》试装现场探班，看着主演们换上一套又一套的贴身戏服，不禁好奇，幕前光鲜亮丽的演员为了维持匀称身材是否“操碎了心”？]]></description>
       <media:thumbnail url="https://cassette.sphdigital.com.sg/image/zaobao/a8be174691299a35165ef8cdcb14076f764bf49039ea79e10ec762cae1f897a5" />
+    </item>
+    <item>
+      <title><![CDATA[#红星大奖2024 女星抢眼造型]]></title>
+      <link>https://www.nuyou.com.sg/style/female-celebs-stunning-fashion-looks-at-star-awards-2024</link>
+      <guid isPermaLink="false">nuyou-7213866</guid>
+      <pubDate>Mon, 22 Apr 2024 07:39:54 GMT</pubDate>
+      <source url="https://woshita1.github.io/CustomRSS/feed.xml">Nuyou 女友</source>
+      <category>时尚</category>
+      <description><![CDATA[黄暄婷“珍珠装”，何盈莹大放闪，洪凌透视裙，林慧玲亮色回归，欧萱蕾丝诱惑……]]></description>
+      <media:thumbnail url="https://cassette.sphdigital.com.sg/image/nuyou/af8b3f5cd1a62e85bdf0bc75cec02cc61ab477b2fd0b1885c65f39568015fb1c" />
     </item>
     <item>
       <title><![CDATA[首次称王封后 田铭耀钟琴夺红星大奖最佳男女主角]]></title>
@@ -1060,6 +1303,16 @@
       <media:thumbnail url="https://cassette.sphdigital.com.sg/image/zaobao/503fa5a4b4718c8856f2b1d25cf5e0a2dc08fe8ea2c429fff1c00d0cf47ee66a" />
     </item>
     <item>
+      <title><![CDATA[本地艺人怎么过情人节？]]></title>
+      <link>https://www.nuyou.com.sg/celebs/how-local-celebs-spent-valentines-day-and-shared-their-affection</link>
+      <guid isPermaLink="false">nuyou-7213500</guid>
+      <pubDate>Thu, 15 Feb 2024 09:43:15 GMT</pubDate>
+      <source url="https://woshita1.github.io/CustomRSS/feed.xml">Nuyou 女友</source>
+      <category>星闻</category>
+      <description><![CDATA[无论两个人还是一个人，都要快乐哦！]]></description>
+      <media:thumbnail url="https://cassette.sphdigital.com.sg/image/nuyou/4e3e126fea39d14643daf943cb62c0a26346fca933b52e8dc1dbaf777243bc92" />
+    </item>
+    <item>
       <title><![CDATA[春节拍全家福少了老公 金银姬哽咽：不习惯]]></title>
       <link>https://www.zaobao.com.sg/entertainment/story20240214-1468004</link>
       <guid isPermaLink="false">zaobao-3015801</guid>
@@ -1068,6 +1321,16 @@
       <category>entertainment</category>
       <description><![CDATA[资深艺人金银姬（金姐）老公李伟才，去年10月11日猝逝，令金姐伤心欲绝，她今年首次在没有老公陪伴下，度过新春佳节，虽有子孙陪伴在侧，但心情依然落寞难受，更坦言在看到全家福照片时，忍不住落泪哭泣！]]></description>
       <media:thumbnail url="https://cassette.sphdigital.com.sg/image/zaobao-sm/5d4dbb725633cf3fb3fd13bfe246c1bc2718ed061b220b7e88826d250ee20117" />
+    </item>
+    <item>
+      <title><![CDATA[本地艺人的龙年拜年装]]></title>
+      <link>https://www.nuyou.com.sg/style/what-did-local-celebs-wear-to-bai-nian-this-2024</link>
+      <guid isPermaLink="false">nuyou-7213467</guid>
+      <pubDate>Tue, 13 Feb 2024 04:16:21 GMT</pubDate>
+      <source url="https://woshita1.github.io/CustomRSS/feed.xml">Nuyou 女友</source>
+      <category>时尚</category>
+      <description><![CDATA[穿出新一年的“龙”华富贵。]]></description>
+      <media:thumbnail url="https://cassette.sphdigital.com.sg/image/nuyou/f3e463760b15fd414248c58c9099da0cf385e710c3088e307732cf565df37ce3" />
     </item>
     <item>
       <title><![CDATA[新剧演残疾泳将 黄暄婷向叶品秀讨教  黄振隆瘦身5公斤]]></title>
@@ -1099,6 +1362,16 @@
       <description><![CDATA[新传媒重头剧《小娘惹之翡翠山》由刘怡伶、黄暄婷、黄晶玲、邓伟德和张哲通担任主角，是对的；给新生代机会，百花齐放，万紫千红，新加坡华语电视才会蓬勃发展。——ccktalk（早报娱乐IG）]]></description>
     </item>
     <item>
+      <title><![CDATA[本地名人示范“红色穿搭”]]></title>
+      <link>https://www.nuyou.com.sg/style/8-celeb-inspired-red-outfits-for-chinese-new-year</link>
+      <guid isPermaLink="false">nuyou-7213389</guid>
+      <pubDate>Fri, 02 Feb 2024 09:34:35 GMT</pubDate>
+      <source url="https://woshita1.github.io/CustomRSS/feed.xml">Nuyou 女友</source>
+      <category>时尚</category>
+      <description><![CDATA[红色比你想象的容易搭配噢~]]></description>
+      <media:thumbnail url="https://cassette.sphdigital.com.sg/image/nuyou/022ea18dee4b05c808905bc23952dced915377e30fd75c224c4b8b93ad7032b7" />
+    </item>
+    <item>
       <title><![CDATA[《小娘惹之翡翠山》黄暄婷首演恶人 黄晶玲为戏减重]]></title>
       <link>https://www.zaobao.com.sg/entertainment/story20240131-1465473</link>
       <guid isPermaLink="false">zaobao-2940219</guid>
@@ -1117,6 +1390,26 @@
       <category>entertainment</category>
       <description><![CDATA[第28届亚洲电视大奖颁奖礼1月12日、13日于越南胡志明市举行，12日（星期五）颁发节目与技术性奖项，13日（星期六）的颁奖礼聚焦戏剧、网剧、演员和主持等奖项。13日的颁奖礼于新加坡时间晚上9时拉开序幕，3小时共颁发21个奖项。]]></description>
       <media:thumbnail url="https://cassette.sphdigital.com.sg/image/zaobao/98302f0a29bbff81bcf3f6d97ba04e1c4a3d10e7302040de85dd633f19e25685" />
+    </item>
+    <item>
+      <title><![CDATA[本地艺人的2024第一PO]]></title>
+      <link>https://www.nuyou.com.sg/celebs/check-out-the-first-posts-from-local-celebrities-welcoming-2024</link>
+      <guid isPermaLink="false">nuyou-7213146</guid>
+      <pubDate>Tue, 02 Jan 2024 04:38:41 GMT</pubDate>
+      <source url="https://woshita1.github.io/CustomRSS/feed.xml">Nuyou 女友</source>
+      <category>星闻</category>
+      <description><![CDATA[看看艺人们有什么新期许。]]></description>
+      <media:thumbnail url="https://cassette.sphdigital.com.sg/image/nuyou/e812506e44c982a894e865f936cec312829140c01c2488c135e6a84ff3352fca" />
+    </item>
+    <item>
+      <title><![CDATA[《女友》2023封面回顾]]></title>
+      <link>https://www.nuyou.com.sg/lifestyle/which-is-your-favourite-nuyou-cover-of-2023</link>
+      <guid isPermaLink="false">nuyou-7213131</guid>
+      <pubDate>Fri, 29 Dec 2023 01:02:00 GMT</pubDate>
+      <source url="https://woshita1.github.io/CustomRSS/feed.xml">Nuyou 女友</source>
+      <category>生活</category>
+      <description><![CDATA[一起回顾，《女友》一年份的精彩封面！#2023]]></description>
+      <media:thumbnail url="https://cassette.sphdigital.com.sg/image/nuyou/8fcefac20c28573f34b85d8c738db81f8ffeb5a7cf76537dfdcfc8b3729b7cb7" />
     </item>
     <item>
       <title><![CDATA[我要大声说：本地演员戴着光环空降？]]></title>
@@ -1138,6 +1431,26 @@
       <media:thumbnail url="https://cassette.sphdigital.com.sg/image/zaobao/86eb5d55c3068541e6922c859e90c975bf1f127e67a888fe6cf515d376717c46" />
     </item>
     <item>
+      <title><![CDATA[亚洲明星都在背的“骑士包”]]></title>
+      <link>https://www.nuyou.com.sg/style/asian-celebrities-in-love-with-the-slouchy-knight-bag-by-daniel-lee</link>
+      <guid isPermaLink="false">nuyou-7212935</guid>
+      <pubDate>Thu, 30 Nov 2023 15:02:32 GMT</pubDate>
+      <source url="https://woshita1.github.io/CustomRSS/feed.xml">Nuyou 女友</source>
+      <category>时尚</category>
+      <description><![CDATA[“爆款制造机”Daniel Lee为Burberry打造的首款包包。]]></description>
+      <media:thumbnail url="https://cassette.sphdigital.com.sg/image/nuyou/c81cf63fd6013a39a2b92e4567e5c142c3e2a4479ba0146d37807f251d378aa5" />
+    </item>
+    <item>
+      <title><![CDATA[本地女星11月最时尚活动造型]]></title>
+      <link>https://www.nuyou.com.sg/style/local-celebrities-gorgeous-looks-at-novembers-events</link>
+      <guid isPermaLink="false">nuyou-7212916</guid>
+      <pubDate>Wed, 29 Nov 2023 10:46:50 GMT</pubDate>
+      <source url="https://woshita1.github.io/CustomRSS/feed.xml">Nuyou 女友</source>
+      <category>时尚</category>
+      <description><![CDATA[本地女星最近都开始穿上party look了！]]></description>
+      <media:thumbnail url="https://cassette.sphdigital.com.sg/image/nuyou/5fd8e7d7d167e9c6af2eb46f765624b2bce5b7efdb26d70363d39ac6b5a62ec7" />
+    </item>
+    <item>
       <title><![CDATA[本地星赴韩追梦 认清定位等待机会]]></title>
       <link>https://www.zaobao.com.sg/entertainment/story20231122-1451323</link>
       <guid isPermaLink="false">zaobao-1820992</guid>
@@ -1146,6 +1459,16 @@
       <category>entertainment</category>
       <description><![CDATA[《寄生上流》横扫奥斯卡，《鱿鱼游戏》红遍全球，韩流偶像屡屡杀入Billboard榜单……近几年韩国娱乐圈发展趋于成熟，影视歌三栖都交出亮眼的成绩单，吸引大批资金涌入之余，也不断开拓海外市场和招募外来人才，其中包括新加坡的。]]></description>
       <media:thumbnail url="https://cassette.sphdigital.com.sg/image/zaobao/d537112d88ce860d8fa6229ae1096cc110694573dab7eb36ec1eae75f1f3ce23" />
+    </item>
+    <item>
+      <title><![CDATA[本地女星的热天清凉装]]></title>
+      <link>https://www.nuyou.com.sg/style/local-celebs-show-you-how-to-beat-the-heat-with-casual-yet-stylish-looks-2</link>
+      <guid isPermaLink="false">nuyou-7212846</guid>
+      <pubDate>Thu, 16 Nov 2023 02:25:27 GMT</pubDate>
+      <source url="https://woshita1.github.io/CustomRSS/feed.xml">Nuyou 女友</source>
+      <category>时尚</category>
+      <description><![CDATA[天气还是热的让人抓狂，来看看女星们都有什么“降暑穿搭”！]]></description>
+      <media:thumbnail url="https://cassette.sphdigital.com.sg/image/nuyou/68689233784a2101ba56fc4a002f823c5aa2900301b5933d71870ef1850ba496" />
     </item>
     <item>
       <title><![CDATA[亚洲电视大奖入围网剧视帝 陈邦鋆既期待又怕受伤害]]></title>
@@ -1178,6 +1501,26 @@
       <media:thumbnail url="https://cassette.sphdigital.com.sg/image/zaobao-sm/8e4c082af6236f6fd1fd595ba0b8d632c0f5504ac8f2681c8524451d4d962f1c" />
     </item>
     <item>
+      <title><![CDATA[亚洲明星的复古毕业照]]></title>
+      <link>https://www.nuyou.com.sg/celebs/asian-celebrities-having-fun-with-the-viral-90s-styled-ai-yearbook-filter</link>
+      <guid isPermaLink="false">nuyou-7212672</guid>
+      <pubDate>Wed, 18 Oct 2023 10:15:55 GMT</pubDate>
+      <source url="https://woshita1.github.io/CustomRSS/feed.xml">Nuyou 女友</source>
+      <category>星闻</category>
+      <description><![CDATA[有的看来很嘻哈、有的很庞克，还有的根本就是美国甜心～]]></description>
+      <media:thumbnail url="https://cassette.sphdigital.com.sg/image/nuyou/d52ca22b039d61814fd1e1f92dd211d09f31f1a2e570da96a83b14f530ca61e1" />
+    </item>
+    <item>
+      <title><![CDATA[明星的夏日穿搭技巧]]></title>
+      <link>https://www.nuyou.com.sg/style/10-fashion-tips-from-celebrities-ootds-for-your-next-summer-vacation</link>
+      <guid isPermaLink="false">nuyou-7212294</guid>
+      <pubDate>Tue, 15 Aug 2023 04:10:13 GMT</pubDate>
+      <source url="https://woshita1.github.io/CustomRSS/feed.xml">Nuyou 女友</source>
+      <category>时尚</category>
+      <description><![CDATA[换上后轻松成为全场焦点~]]></description>
+      <media:thumbnail url="https://cassette.sphdigital.com.sg/image/nuyou/c4ec65666c7a26808cb53df5fbefdb214ad715d81420ac3aae5dea43d71f27e1" />
+    </item>
+    <item>
       <title><![CDATA[刘怡伶学泰拳叹辛苦全身痛]]></title>
       <link>https://www.zaobao.com.sg/entertainment/story20230806-1358915</link>
       <guid isPermaLink="false">zaobao-1358915</guid>
@@ -1186,6 +1529,17 @@
       <category>entertainment</category>
       <description><![CDATA[首次体验泰拳，刘怡伶觉得有趣“动作有点像舞蹈”。]]></description>
       <media:thumbnail url="https://cassette.sphdigital.com.sg/image/zaobao-sm/7b9eee2db75ee4f8ea9a3b515c721f5f92dcdb2f744c4f88ede96a2e22f890e8" />
+    </item>
+    <item>
+      <title><![CDATA[本地明星在THREADS都PO了什么？]]></title>
+      <link>https://www.nuyou.com.sg/celebs/what-did-local-celebs-post-on-their-threads-account</link>
+      <guid isPermaLink="false">nuyou-7212101</guid>
+      <pubDate>Wed, 12 Jul 2023 06:59:30 GMT</pubDate>
+      <source url="https://woshita1.github.io/CustomRSS/feed.xml">Nuyou 女友</source>
+      <category>星闻</category>
+      <description><![CDATA[竟然有人po蟑螂和壁虎？!
+#你threads了吗？]]></description>
+      <media:thumbnail url="https://cassette.sphdigital.com.sg/image/nuyou/d6d5fa2de2d1093c1ca7d19b160c8ad1ef1cf9beefca4e419556be3c236b999d" />
     </item>
     <item>
       <title><![CDATA[Hendi Widodo 匠心定制豪华婚宴]]></title>
