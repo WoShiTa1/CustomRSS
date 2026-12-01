@@ -73,10 +73,58 @@ async function searchTeaserSite({ key, source, origin }, term) {
   });
 }
 
+// Muse Singapore is a Wix site. Its site search needs the public visitor token Wix gives every visitor,
+// and its matching is loose (single characters, partial words), so results are filtered to exact mentions.
+const MUSE_ORIGIN = 'https://www.musesingapore.com';
+const WIX_SITE_SEARCH_APP = '1484cb44-49cd-5b39-9681-75188ab429de';
+let museToken;
+
+async function searchMuse(term) {
+  museToken ??= fetchJson(`${MUSE_ORIGIN}/_api/v1/access-tokens`).then(json => {
+    const token = json?.apps?.[WIX_SITE_SEARCH_APP]?.instance;
+    if (!token) throw new Error('Muse Singapore: no site search token in access-tokens response');
+    return token;
+  });
+  const json = await fetchJson(`${MUSE_ORIGIN}/_api/search-services-sitesearch/v1/search`, {
+    method: 'POST',
+    headers: { 'Content-Type': 'application/json', authorization: await museToken },
+    body: JSON.stringify({
+      documentType: 'public/blog/posts',
+      query: term,
+      paging: { skip: 0, limit: 50 },
+      includeSeoHidden: false,
+      ordering: { ordering: [{ fieldName: 'publishDate', direction: 'DESC' }] },
+      language: 'en',
+      properties: [],
+      fuzzy: false,
+    }),
+  });
+  if (!Array.isArray(json?.documents)) throw new Error(`Unexpected Muse response: ${JSON.stringify(json).slice(0, 500)}`);
+  const terms = SEARCH_TERMS.map(t => t.toLowerCase());
+  return json.documents
+    .filter(d => terms.some(t => `${d.title} ${d.description}`.toLowerCase().includes(t)))
+    .map(d => ({
+      guid: `muse-${d.id}`,
+      source: 'Muse Singapore',
+      title: d.title,
+      link: `${MUSE_ORIGIN}${d.url}`,
+      date: new Date(d.publishDate),
+      category: d.tags?.[0],
+      summary: d.description?.length > 200 ? `${d.description.slice(0, 200)}…` : d.description,
+      thumbnail: d.documentImage?.name,
+    }));
+}
+
+// Muse sits behind Cloudflare bot protection, so a failure there shouldn't block the other sources
+const warnAndSkip = source => error => {
+  console.log(`::warning::${source} skipped: ${error.message}`);
+  return [];
+};
+
 async function buildFeed() {
   try {
     const results = await Promise.all(
-      SEARCH_TERMS.flatMap(term => [searchZaobao(term), ...TEASER_SITES.map(site => searchTeaserSite(site, term))])
+      SEARCH_TERMS.flatMap(term => [searchZaobao(term), ...TEASER_SITES.map(site => searchTeaserSite(site, term)), searchMuse(term).catch(warnAndSkip('Muse Singapore'))])
     );
 
     // Merge, de-duplicate across search terms, newest first
@@ -105,9 +153,9 @@ async function buildFeed() {
     const rssFeed = `<?xml version="1.0" encoding="UTF-8" ?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:media="http://search.yahoo.com/mrss/">
   <channel>
-    <title>${terms} · 联合早报, ICON &amp; Nuyou</title>
+    <title>${terms} · 联合早报, ICON, Nuyou &amp; Muse</title>
     <link>${SITE_URL}</link>
-    <description>联合早报, ICON Singapore and Nuyou search results for ${terms}</description>
+    <description>联合早报, ICON Singapore, Nuyou and Muse Singapore search results for ${terms}</description>
     <language>zh-cn</language>
     <lastBuildDate>${lastBuildDate.toUTCString()}</lastBuildDate>
     <atom:link href="${FEED_URL}" rel="self" type="application/rss+xml" />${itemsXml}

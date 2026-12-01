@@ -1,9 +1,9 @@
 <?xml version="1.0" encoding="UTF-8" ?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:media="http://search.yahoo.com/mrss/">
   <channel>
-    <title>刘怡伶 / Tasha Low · 联合早报, ICON &amp; Nuyou</title>
+    <title>刘怡伶 / Tasha Low · 联合早报, ICON, Nuyou &amp; Muse</title>
     <link>https://woshita1.github.io/CustomRSS/</link>
-    <description>联合早报, ICON Singapore and Nuyou search results for 刘怡伶 / Tasha Low</description>
+    <description>联合早报, ICON Singapore, Nuyou and Muse Singapore search results for 刘怡伶 / Tasha Low</description>
     <language>zh-cn</language>
     <lastBuildDate>Tue, 01 Dec 2026 02:36:28 GMT</lastBuildDate>
     <atom:link href="https://woshita1.github.io/CustomRSS/feed.xml" rel="self" type="application/rss+xml" />
@@ -1024,6 +1024,16 @@
       <category>entertainment</category>
       <description><![CDATA[新加坡重头剧《小娘惹之翡翠山》（简称《翡翠山》）星期四（3月6日）在土生文化馆（Peranakan Museum）举行记者会。23名演员浩浩荡荡亮相，当中包括特地从台湾飞来新加坡，6日过42岁生日的修杰楷。]]></description>
       <media:thumbnail url="https://cassette.sphdigital.com.sg/image/zaobao/0326c42282127014ee95e51f49b73ab15b3c45e6df8c642b4dfef0fe43a7f89f" />
+    </item>
+    <item>
+      <title><![CDATA[黄暄婷+刘怡伶: 戏里较劲  戏外交心]]></title>
+      <link>https://www.musesingapore.com/post/chantalle-ng-and-tasha-low-real-life-bffs-who-are-enemies-on-tv</link>
+      <guid isPermaLink="false">muse-38c62f4c-9bb8-4ddb-97d8-9f93f9e4b252</guid>
+      <pubDate>Sun, 02 Mar 2025 05:50:42 GMT</pubDate>
+      <source url="https://woshita1.github.io/CustomRSS/feed.xml">Muse Singapore</source>
+      <category>Cover Story</category>
+      <description><![CDATA[她们是荧幕上的新一代小娘惹，在剧中是势同水火的仇人，脱下戏服后则情同姐妹。君子和而不同，黄暄婷(Chantalle Ng)和刘怡伶(Tasha Low)老友鬼鬼，性格却各走极端，难得的是能够彼此包容，互相打气，在复杂的人际圈子里建立深厚友谊。 Words / Oh Chin Wee 胡锦伟 Creative Direction / Chua Kwee Peng Photography / Euge…]]></description>
+      <media:thumbnail url="https://static.wixstatic.com/media/c08fce_faddd67654bb421183a1f01a9e8d6cf7~mv2.jpg" />
     </item>
     <item>
       <title><![CDATA[2025年本地剧强档出击 谢韶光和陈汉玮同台飙戏]]></title>
